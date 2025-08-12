@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "time": "2025-08-10T15:11:00Z",
+    "title": "Зеленський прагне бути за столом переговорів з Трампом і Путіним",
+    "link": "https://www.reuters.com/world/zelenskiy-seeks-a-place-table-with-trump-putin-2025-08-10/",
+    "isImportant": true
+  },
+  {
+    "id": 2,
+    "time": "2025-08-10T13:42:00Z",
+    "title": "Ізраїль зазнає нових закликів скасувати план наступу на Газу",
+    "link": "https://www.reuters.com/world/israel-faces-fresh-calls-scrap-new-gaza-offensive-plan-2025-08-10/",
+    "isImportant": true
+  },
+  {
+    "id": 3,
+    "time": "2025-08-10T07:45:00Z",
+    "title": "Південна Корея скоротила військо на 20 % через низький рівень народжуваності",
+    "link": "https://www.theguardian.com/world/2025/aug/10/south-koreas-military-shrinks-by-20-percent-low-birthrate",
+    "isImportant": false
+  },
+  {
+    "id": 4,
+    "time": "2025-08-09T18:47:00Z",
+    "title": "У ‘Резерв+’ додали нову відстрочку для працівників освіти та наукових установ",
+    "link": "https://suspilne.media/1084707-u-rezerv-dodali-novu-vidstrocku-dla-pracivnikiv-zakladiv-visoi-i-profesijnoi-osviti-naukovih-ustanov-j-organizacij/",
+    "isImportant": true
+  }
+]

@@ -1,0 +1,10 @@
+.blogWrapper {
+  background: #222;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.blogWrapper a {
+  color: #4da3ff;
+}

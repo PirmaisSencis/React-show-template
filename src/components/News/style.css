@@ -1,0 +1,29 @@
+.newsWrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.newsWrapper p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #d9534f; 
+  min-width: 40px; 
+}
+
+.newsWrapper a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #333;
+}
+
+.basic-news {
+  color: #333;
+}
+
+.important-news {
+  background-color: #e5e5e5;
+  font-weight: bold;
+  padding: 2px 4px;
+}
